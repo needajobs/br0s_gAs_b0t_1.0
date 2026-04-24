@@ -1,3 +1,4 @@
+const token = require('./.token');
 const { Client, GatewayIntentBits } = require('discord.js');
 
 const client = new Client({
@@ -49,4 +50,4 @@ client.on('messageCreate', (message) => {
   }
 );
 
-client.login('MTQ5NzI0OTk1NTYzNzc1NTkxNA.GbItiE.R3KoWaOkDZYlzt5F5rghI5tgdgzNVBiOTmzTH0');
+client.login(token);
