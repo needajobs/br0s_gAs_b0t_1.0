@@ -1,3 +1,17 @@
+import express from "express";
+const app = express();
+
+// Root endpoint (this fixes your 404)
+app.get("/", (req, res) => {
+  res.send("Bot is alive");
+});
+
+// IMPORTANT: use 0.0.0.0 and process.env.PORT for Replit
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Web server running on port ${PORT}`);
+});
+
 const token = require('./.token');
 const { Client, GatewayIntentBits } = require('discord.js');
 
